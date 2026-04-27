@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "TermReadKey-2.38.tar.gz",
+      "gost12": "55495a549fead9b22debe18923596c8b169fe508d5e796481cffd9c79d178ae4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "TermReadKey-2.38.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/J/JS/JSTOWE/TermReadKey-2.38.tar.gz",
+      "sha256": "5a645878dc570ac33661581fbb090ff24ebce17d43ea53fd22e105a856a47290",
+      "size": 85164,
+      "token": "https://cpan.metacpan.org/authors/id/J/JS/JSTOWE/TermReadKey-2.38.tar.gz",
+      "wanted": "TermReadKey-2.38.tar.gz"
+    },
+    {
+      "dst_name": "perl-TermReadKey-configure-c99.patch",
+      "gost12": "65aba9298d9ef997e362f0684cc56bc585bbf26c97fb359c2042a6a448d7a37f",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "perl-TermReadKey-configure-c99.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-TermReadKey/raw/rawhide/f/perl-TermReadKey-configure-c99.patch",
+      "sha256": "b4f569fa7658cc9fee1a18fa38b813e124e522bc854e3d2197fdf2e87778cf86",
+      "size": 5167,
+      "token": "https://src.fedoraproject.org/rpms/perl-TermReadKey/raw/rawhide/f/perl-TermReadKey-configure-c99.patch",
+      "wanted": "perl-TermReadKey-configure-c99.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-TermReadKey",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.38-1",
+    "name": "perl-TermReadKey",
+    "release": "1",
+    "version": "2.38"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-TermReadKey.spec",
+    "gost12": "c0271f028040b8ed31dcedd6c623d67f40ac73b4cbca3b36b9ad22d2ab76decd",
+    "preprocessed_sha256": "2db19de896d4e2b26e40c9bdca12c13e5576b7456d184dc0f9cbefd28dd2ea82",
+    "sha256": "d763fcee45ffe668b2213b98bd56ddd2303d2f7d285ea6c8cdebab42108cf57a"
+  }
+}

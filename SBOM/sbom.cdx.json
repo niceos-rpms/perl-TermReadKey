@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/TermReadKey"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "TermReadKey AND (GPL-1.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "perl-TermReadKey",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-TermReadKey"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.38-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d763fcee45ffe668b2213b98bd56ddd2303d2f7d285ea6c8cdebab42108cf57a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "899d3ff8742a8eb833cadd620f84593f4c2aa45b228bdb40cc2b3d36480e7463"
+        }
+      ],
+      "purl": "pkg:rpm/perl-TermReadKey@2.38-1",
+      "type": "library",
+      "version": "2.38-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5a645878dc570ac33661581fbb090ff24ebce17d43ea53fd22e105a856a47290"
+        }
+      ],
+      "name": "TermReadKey-2.38.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/J/JS/JSTOWE/TermReadKey-2.38.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "TermReadKey-2.38.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b4f569fa7658cc9fee1a18fa38b813e124e522bc854e3d2197fdf2e87778cf86"
+        }
+      ],
+      "name": "perl-TermReadKey-configure-c99.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-TermReadKey/raw/rawhide/f/perl-TermReadKey-configure-c99.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "perl-TermReadKey-configure-c99.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/TermReadKey"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "TermReadKey AND (GPL-1.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "perl-TermReadKey",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-TermReadKey"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.38-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d763fcee45ffe668b2213b98bd56ddd2303d2f7d285ea6c8cdebab42108cf57a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "899d3ff8742a8eb833cadd620f84593f4c2aa45b228bdb40cc2b3d36480e7463"
+        }
+      ],
+      "purl": "pkg:rpm/perl-TermReadKey@2.38-1",
+      "type": "library",
+      "version": "2.38-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
